@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Srimathi D</h1>
-<h3 align="center">An aspiring Computer Science Engineering student with a foundation in programming and algorithms. Eager to apply theoretical knowledge through hands-on projects and internships to contribute to innovative software solutions.</h3>
+<h3 align="center">I'm an RPA Developer specializing in UiPath automation, workflow development, Excel data processing, and UI automation. I have experience working on data validation, transaction reconciliation, and automated report generation. With additional knowledge of Python, SQL, and web development, I'm passionate about building reliable automation solutions that improve efficiency and simplify business processes.</h3>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
